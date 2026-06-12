@@ -1,0 +1,9 @@
+Vue.createApp({
+    data(){
+        return{
+            name:"長田",
+            course:"IT",
+            hobby:"ゲーム"
+        };
+    }
+}).mount("#app");

@@ -1,0 +1,9 @@
+Vue.createApp({
+    data(){
+        return{
+            item:"リンゴ",
+            price:120,
+            quantity:3
+        };
+    }
+}).mount("#app");
